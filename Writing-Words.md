@@ -3,3 +3,9 @@ Once the Inverse and Direct Kinematics are full determined is possible to more p
 
 ### Interface to Draw each letter
 ![Mouse Draw Template](https://raw.githubusercontent.com/akafael/LexyRobot/master/doc/img/pen.png)
+
+## 2. Save the .mat file inside the folder [letters](https://github.com/akafael/LexyRobot/tree/master/matlab/letters) with the name given by "letter"+ "letter that you draw" + ".mat". Ex: the letter A curve is stored in the file letterA.mat
+
+## 3. Run using the Lexy Robot test file
+
+## 4. Run using the Lexy Robot GUI, by writing the letter or a word with the letter in the input box and clicking in write.
