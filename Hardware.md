@@ -14,6 +14,6 @@ LexyRobot - Hardware
  - Wires
  - Marker
 
-## Final Version
+## Robot Image
 
 ![LexyRobot Hardware](https://github.com/akafael/LexyRobot/raw/master/doc/img/lexyRobotHardware.png)
