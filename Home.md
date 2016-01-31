@@ -5,6 +5,6 @@ This is the documentation about the project. It was developed a Robotic Arm Mani
 
  - [Hardware](https://github.com/akafael/LexyRobot/wiki/Hardware): - Details about the Robot Project
  - [GUI](https://github.com/akafael/LexyRobot/wiki/GUI): User Interface In Matlab
- - [Control](): Inverse Kinematics and Direct Kinematics
+ - [Control](https://github.com/akafael/LexyRobot/wiki/Control): Inverse Kinematics and Direct Kinematics
  - [Writing Words](https://github.com/akafael/LexyRobot/wiki/Writing-Words): Recipe to write using MATLAB
  - [Path Planning]()
