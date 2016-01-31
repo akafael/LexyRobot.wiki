@@ -12,6 +12,7 @@ LexyRobot - Hardware
  - 1 [Servo Motor HS 81](https://www.servocity.com/html/hs-81_micro.html)
  - 1 Mini Breadboard
  - Wires
+ - Marker
 
 ## Final Version
 
