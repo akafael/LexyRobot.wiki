@@ -11,4 +11,6 @@ The user interface was created in MATLAB using [GUIDE](https://www.mathworks.com
   - Move Pen Up: Control Actuator Up and Down
   - Write Name: Write Robot Name
 
+
+#### GUI running in Ubuntu
 ![LexyRobotGUI](https://raw.githubusercontent.com/akafael/LexyRobot/master/doc/img/lexyRobotGUI.png)
